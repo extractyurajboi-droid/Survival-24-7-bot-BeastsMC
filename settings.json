@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "beastsmc.mcsh.gg",
+    "ip": "148.113.0.7",
     "port": 39792,
     "version": "1.20.4",
     "try-creative": false
